@@ -1,0 +1,59 @@
+/* Styles for marked participants */
+.speaker-tracker-talked {
+  border: 3px solid #dc2626 !important;
+  border-radius: 8px !important;
+  box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.3) !important;
+}
+
+.speaker-tracker-talked::after {
+  content: "✓ TALKED";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  background: #dc2626;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: bold;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+/* Hover effect for clickable cards */
+.oZRSLe:hover {
+  cursor: pointer;
+  opacity: 0.9;
+}
+
+/* Notification for clicks */
+.speaker-tracker-notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #059669;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 8px;
+  z-index: 10000;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  animation: slideIn 0.3s ease-out;
+}
+
+.speaker-tracker-notification.unmarked {
+  background: #dc2626;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
